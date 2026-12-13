@@ -1,0 +1,60 @@
+{
+  "best_model_name": "Random Forest",
+  "selection_criterion": "5-fold Stratified CV Accuracy on training split",
+  "scaler_type": "none",
+  "best_params": {
+    "max_depth": null,
+    "min_samples_split": 5,
+    "n_estimators": 200
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_samples": 1760,
+  "test_samples": 440,
+  "feature_columns": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "target_column": "label",
+  "class_names": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "cv_metrics": {
+    "cv_accuracy": 0.9960227272727273,
+    "cv_accuracy_std": 0.004953294254023494,
+    "cv_f1_macro": 0.9960020459336991
+  },
+  "test_metrics": {
+    "accuracy": 0.9954545454545455,
+    "precision_macro": 0.9956709956709957,
+    "recall_macro": 0.9954545454545454,
+    "f1_macro": 0.9954517027687758,
+    "f1_weighted": 0.9954517027687759
+  }
+}

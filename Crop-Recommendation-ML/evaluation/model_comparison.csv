@@ -1,0 +1,5 @@
+model_name,scaler_type,cv_accuracy,cv_accuracy_std,cv_f1_macro,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_f1_weighted,selected_best,best_params
+Random Forest,none,0.996023,0.004953,0.996002,0.995455,0.995671,0.995455,0.995452,0.995452,True,"{""max_depth"": null, ""min_samples_split"": 5, ""n_estimators"": 200}"
+Support Vector Machine,standard,0.985795,0.001797,0.985696,0.988636,0.989742,0.988636,0.988595,0.988595,False,"{""C"": 10.0, ""gamma"": ""scale"", ""kernel"": ""linear""}"
+Decision Tree,none,0.985795,0.006723,0.985798,0.979545,0.980598,0.979545,0.979423,0.979423,False,"{""criterion"": ""gini"", ""max_depth"": null, ""min_samples_split"": 5}"
+K-Nearest Neighbors,standard,0.975568,0.011017,0.97544,0.981818,0.982348,0.981818,0.98169,0.98169,False,"{""n_neighbors"": 5, ""p"": 1, ""weights"": ""distance""}"

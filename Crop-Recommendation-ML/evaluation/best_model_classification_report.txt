@@ -1,0 +1,34 @@
+Best Selected Model: Random Forest
+Test Accuracy: 0.995455
+Macro Precision: 0.995671
+Macro Recall: 0.995455
+Macro F1-score: 0.995452
+
+              precision    recall  f1-score   support
+
+       apple     1.0000    1.0000    1.0000        20
+      banana     1.0000    1.0000    1.0000        20
+   blackgram     1.0000    0.9500    0.9744        20
+    chickpea     1.0000    1.0000    1.0000        20
+     coconut     1.0000    1.0000    1.0000        20
+      coffee     1.0000    1.0000    1.0000        20
+      cotton     1.0000    1.0000    1.0000        20
+      grapes     1.0000    1.0000    1.0000        20
+        jute     0.9524    1.0000    0.9756        20
+ kidneybeans     1.0000    1.0000    1.0000        20
+      lentil     1.0000    1.0000    1.0000        20
+       maize     0.9524    1.0000    0.9756        20
+       mango     1.0000    1.0000    1.0000        20
+   mothbeans     1.0000    1.0000    1.0000        20
+    mungbean     1.0000    1.0000    1.0000        20
+   muskmelon     1.0000    1.0000    1.0000        20
+      orange     1.0000    1.0000    1.0000        20
+      papaya     1.0000    1.0000    1.0000        20
+  pigeonpeas     1.0000    1.0000    1.0000        20
+ pomegranate     1.0000    1.0000    1.0000        20
+        rice     1.0000    0.9500    0.9744        20
+  watermelon     1.0000    1.0000    1.0000        20
+
+    accuracy                         0.9955       440
+   macro avg     0.9957    0.9955    0.9955       440
+weighted avg     0.9957    0.9955    0.9955       440
